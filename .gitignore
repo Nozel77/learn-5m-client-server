@@ -1,0 +1,20 @@
+# env
+.env
+
+# server cache
+cache/
+server-data/cache/
+
+# logs
+logs/
+*.log
+
+# database
+*.db
+
+# OS
+.DS_Store
+Thumbs.db
+
+#postal-map
+**/postal-map/
